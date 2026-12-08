@@ -1,0 +1,40 @@
+{
+  "source_sha256": "e7274e19eea9cdf18cc229a5314a0a3d07dd63b35c04e2cd127cf06a9f98824f",
+  "jumps": [
+    {
+      "gravity_m_s2": 1.7541080128951108,
+      "accel_px_s2": 122.18196334520759,
+      "rms_px": 0.5925084170866111,
+      "apex_s": 8.545019530060078,
+      "apex_row": -40.36200073178647,
+      "jump": 1,
+      "first_frame": 238,
+      "last_frame": 270,
+      "first_time_s": 7.999156,
+      "last_time_s": 9.067267,
+      "n_frames": 33,
+      "calibration_px": 46,
+      "scale_m_px": 0.014356521739130435,
+      "sensitivity_min": 1.5144870671970345,
+      "sensitivity_max": 1.9196160548270866
+    },
+    {
+      "gravity_m_s2": 1.8045896619347048,
+      "accel_px_s2": 122.96567956853683,
+      "rms_px": 0.5643967023409876,
+      "apex_s": 11.648098687781548,
+      "apex_row": -38.45050228475179,
+      "jump": 2,
+      "first_frame": 332,
+      "last_frame": 361,
+      "first_time_s": 11.136121999999999,
+      "last_time_s": 12.103567,
+      "n_frames": 30,
+      "calibration_px": 45,
+      "scale_m_px": 0.014675555555555555,
+      "sensitivity_min": 1.5878956908725386,
+      "sensitivity_max": 2.0198759077573
+    }
+  ],
+  "mean_gravity_m_s2": 1.7793488374149078
+}
